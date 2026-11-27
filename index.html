@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sessão Diagnóstico de Estilo de Vida com Marina Rondon: um olhar integral sobre sua saúde, seus valores e como você se planeja e se organiza. Black Friday 25% OFF até 30/11.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diagnóstico de Estilo de Vida · Arquitetura de Vida">
+<meta property="og:description" content="Como está a sua vida hoje? Black Friday 25% OFF até 30/11, com Marina Rondon.">
+<meta property="og:image" content="https://arquiteturadevida.github.io/diagnostico/marina-diagnostico.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="catavento.png">
+<title>Diagnóstico de Estilo de Vida · Black Friday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Arquitetura de Vida: creme de base, laranjas à frente, rosa de acento, acinzentado do logo nos textos de apoio.
+   Página enxuta para uma sessão única: o quê, para quem, com o que sai, prova, oferta. */
+:root{
+  --creme:#F5EBDD; --papel:#FFFBF5; --bege:#E6D8C5;
+  --cinza:#7A6D5A; --rosa:#CC0447; --vibra:#FF572F; --laranja:#E8631F; --amarelo:#FF8D22;
+  --tinta:#2E2A27; --branco:#fff;
+  --f-t:"Montserrat","Arial Black",system-ui,sans-serif; --f-x:"Lato","Helvetica Neue",Arial,sans-serif;
+  --grad:linear-gradient(100deg,var(--laranja),var(--vibra) 45%,var(--rosa));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font:18px/1.6 var(--f-x);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--rosa)}
+p{margin:0}
+h1,h2,h3{font-family:var(--f-t);margin:0;text-wrap:balance}
+.faixa{padding:clamp(48px,8vw,88px) max(16px,4vw)}
+.miolo{max-width:1080px;margin-inline:auto}
+.papel{background:var(--papel)}
+.olho{font-family:var(--f-t);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rosa);margin:0 0 12px}
+h2{font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.02;font-size:clamp(30px,4.8vw,50px);color:var(--laranja)}
+.marca{background:linear-gradient(90deg,rgba(255,141,34,.75),rgba(255,141,34,.12)) 0 82%/100% .36em no-repeat;padding-inline:.05em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:16px 30px;border-radius:999px;background:var(--grad);color:var(--branco);font-family:var(--f-t);font-weight:800;font-size:16px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 24px -12px rgba(204,4,71,.7);transition:transform .15s}
+.btn:hover{transform:translateY(-1px);color:var(--branco)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+
+/* Topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1080px;margin-inline:auto;padding:18px max(16px,4vw) 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cinza);font-size:16px;line-height:1.1}
+.logo img{width:38px}
+.topo .btn{min-height:44px;padding:10px 18px;font-size:13px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,60px);align-items:center;max-width:1080px;margin-inline:auto;padding:clamp(24px,4vw,48px) max(16px,4vw) clamp(48px,7vw,80px)}
+.tag{font-family:var(--f-t);font-weight:800;font-size:clamp(14px,1.6vw,16px);letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);margin-bottom:14px}
+.hero h1{font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.92;font-size:clamp(46px,8vw,92px);color:var(--laranja)}
+.hero h1 span{color:var(--rosa)}
+.slogan{margin-top:18px;font-family:var(--f-t);font-weight:800;font-size:clamp(19px,2.4vw,24px);line-height:1.25;color:var(--tinta)}
+.lead{margin-top:14px;font-size:clamp(17px,2vw,19px);max-width:58ch}
+.para{margin-top:12px;font-weight:700;color:var(--rosa)}
+.fichas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.fichas li{font-size:14px;font-weight:700;background:var(--papel);border:1px solid var(--bege);padding:6px 13px;border-radius:999px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
+.selo{font-size:15px;color:var(--cinza)}
+.selo b{color:var(--rosa)}
+.foto{position:relative;justify-self:center;width:min(100%,380px)}
+.foto img{width:100%;aspect-ratio:348/520;object-fit:cover;object-position:50% 30%;border-radius:6px}
+.foto::before{content:"";position:absolute;inset:auto -16px -16px 16px;height:55%;background:var(--grad);opacity:.9;z-index:-1;border-radius:6px}
+
+/* Caos */
+.tres-linhas{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tres-linhas li{background:var(--branco);border-radius:14px;padding:20px 22px;font-size:17px;font-weight:700;line-height:1.4}
+.tres-linhas li::before{content:"";display:block;width:28px;height:4px;border-radius:2px;background:var(--grad);margin-bottom:12px}
+
+/* Sessão */
+.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.momento{background:var(--creme);border-radius:14px;padding:22px}
+.momento h3{font-weight:900;font-size:20px;color:var(--rosa);text-transform:uppercase;letter-spacing:-.01em}
+.momento p{margin-top:6px;font-size:16px;color:var(--cinza)}
+.sai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:40px;align-items:center}
+.sai h3{font-weight:900;font-size:22px;text-transform:uppercase;color:var(--laranja)}
+.checks{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.checks li{display:flex;gap:12px;font-size:18px}
+.checks li::before{content:"✓";font-weight:900;color:var(--rosa)}
+.material{background:var(--grad);color:var(--branco);border-radius:16px;padding:24px 26px;font-size:18px}
+.material b{display:block;font-family:var(--f-t);font-weight:900;font-size:clamp(22px,2.8vw,28px);text-transform:uppercase;line-height:1.1;margin-bottom:6px}
+
+/* Prova */
+.numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.num{border-top:3px solid var(--laranja);padding-top:12px}
+.num strong{display:block;font-family:var(--f-t);font-weight:900;font-size:clamp(34px,5vw,52px);line-height:1;color:var(--laranja);font-variant-numeric:tabular-nums}
+.num span{font-size:16px;color:var(--cinza)}
+.fonte{margin-top:12px;font-size:14px;color:var(--cinza)}
+.depos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.depo{margin:0;background:var(--branco);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.depo blockquote{margin:0;font-size:17px;line-height:1.55}
+.depo figcaption{font-family:var(--f-t);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--rosa)}
+
+/* Oferta */
+.oferta-faixa{background:var(--grad);color:var(--branco)}
+.oferta-faixa h2{color:var(--branco)}
+.oferta-faixa .olho{color:var(--branco);opacity:.9}
+.oferta{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px;margin-top:28px}
+.preco{background:var(--papel);color:var(--tinta);border-radius:20px;padding:clamp(24px,4vw,36px)}
+.de{color:var(--cinza);text-decoration:line-through}
+.valor{font-family:var(--f-t);font-weight:900;font-size:clamp(44px,6vw,60px);line-height:1.05;color:var(--rosa);letter-spacing:-.03em}
+.valor small{font-size:18px;font-weight:800;color:var(--tinta);letter-spacing:0}
+.preco .obs{margin-top:6px;font-size:15px;color:var(--cinza)}
+.preco .btn{width:100%;margin-top:22px}
+.mentoria{margin-top:16px;font-weight:700;font-size:16px;color:var(--rosa)}
+.passos{border-radius:20px;border:2px solid rgba(255,255,255,.55);padding:clamp(24px,4vw,36px)}
+.passos h3{font-weight:900;font-size:20px;text-transform:uppercase}
+.passos ol{margin:14px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:10px;font-size:17px}
+.passos .site{margin-top:18px;font-size:16px}
+.passos a{color:var(--branco)}
+
+/* Fecho */
+.fecho{text-align:center}
+.fecho h2{font-size:clamp(28px,4.2vw,44px)}
+.fecho h2 em{font-style:normal;color:var(--rosa)}
+.fecho .cta{justify-content:center}
+.assina{margin-top:22px;font-style:italic;color:var(--cinza)}
+.rodape{text-align:center;font-size:14px;color:var(--cinza);padding:24px 16px 32px;border-top:1px solid var(--bege);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px}
+.rodape a{color:var(--cinza)}
+
+@media (max-width:860px){
+  .hero,.sai,.oferta{grid-template-columns:minmax(0,1fr)}
+  .foto{order:-1;width:min(76%,300px)}
+  .tres-linhas,.momentos,.depos{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .numeros{grid-template-columns:minmax(0,1fr)}
+  .topo .logo span{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <a class="logo" href="#inicio"><img src="catavento.png" alt=""><span>arquitetura<br>de vida</span></a>
+  <a class="btn" href="#oferta">Quero a minha sessão</a>
+</header>
+
+<main id="inicio">
+  <!-- 1. Topo -->
+  <section class="hero">
+    <div>
+      <p class="tag">Sessão Diagnóstico de Estilo de Vida</p>
+      <h1>Como está a sua vida <span>hoje?</span></h1>
+      <p class="slogan">Um olhar para o caos. Um norte para o leve.</p>
+      <p class="lead">Um encontro com um olhar integral sobre sua saúde, seus valores e como você se planeja e se organiza, para alinhar seu tempo e sua energia aos seus inegociáveis.</p>
+      <p class="para">Para quem está cansada de estar cansada.</p>
+      <ul class="fichas" aria-label="Formato da sessão">
+        <li>Individual e online</li><li>Até 2h</li><li>Questionário prévio</li><li>Material de apoio personalizado</li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="#oferta">Quero a minha sessão</a>
+        <span class="selo"><b>Black Friday · 25% OFF</b> até 30/11</span>
+      </div>
+    </div>
+    <figure class="foto" style="margin:0">
+      <img src="marina-diagnostico.jpg" alt="Marina Rondon sorrindo, em casa">
+    </figure>
+  </section>
+
+  <!-- 2. O caos que conecta -->
+  <section class="faixa papel">
+    <div class="miolo">
+      <p class="olho">Antes de planejar o novo ano</p>
+      <h2>Olhe para a <span class="marca">vida de hoje.</span></h2>
+      <ul class="tres-linhas">
+        <li>O que está drenando o seu tempo e a sua energia.</li>
+        <li>O que mais precisa da sua atenção agora.</li>
+        <li>Como a sua rotina influencia a sua energia e a sua saúde.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. A sessão -->
+  <section class="faixa">
+    <div class="miolo">
+      <p class="olho">Como funciona</p>
+      <h2>Três momentos, <span class="marca">um encontro</span></h2>
+      <div class="momentos">
+        <div class="momento"><h3>Valores</h3><p>Um exercício para descobrir os seus inegociáveis.</p></div>
+        <div class="momento"><h3>Casa da Vida</h3><p>A avaliação dos 12 pilares da sua vida.</p></div>
+        <div class="momento"><h3>Estrutura</h3><p>Como você se planeja e se organiza hoje.</p></div>
+      </div>
+      <div class="sai">
+        <div>
+          <h3>Você sai com</h3>
+          <ul class="checks">
+            <li>Clareza sobre os seus inegociáveis</li>
+            <li>Poucas ferramentas, as certas para você</li>
+            <li>Primeiros passos práticos para colocar em ação já</li>
+          </ul>
+        </div>
+        <div class="material"><b>E 5 dias depois</b>um material de apoio com orientações personalizadas, para relembrar e seguir.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Prova -->
+  <section class="faixa papel">
+    <div class="miolo">
+      <p class="olho">Quem já fez</p>
+      <h2>Fez parar, olhar, <span class="marca">replanejar e direcionar.</span></h2>
+      <div class="numeros">
+        <div class="num"><strong>100%</strong><span>recomendariam a sessão</span></div>
+        <div class="num"><strong>87,5%</strong><span>se sentiram totalmente ouvidas</span></div>
+        <div class="num"><strong>75%</strong><span>disseram que excedeu as expectativas</span></div>
+      </div>
+      <p class="fonte">Avaliação anônima de 8 clientes da sessão.</p>
+      <div class="depos">
+        <figure class="depo"><blockquote>“Fez pensar em coisas básicas e necessárias da nossa vida, que a correria que vivemos atropela. Fez parar, olhar, replanejar e direcionar. Ajudou a enxergar o que a gente às vezes não vê.”</blockquote><figcaption>Cliente</figcaption></figure>
+        <figure class="depo"><blockquote>“Hoje o planejado foi caos: filho passou mal na escola, atropelou a agenda. Antes de enlouquecer, parei e pensei: o que é prioridade pra mim? Então cuidei do filho, de mim, e depois fui ver o resto!”</blockquote><figcaption>Cliente</figcaption></figure>
+        <figure class="depo"><blockquote>“Uma ótima época para repensarmos sobre o que estamos fazendo e como deixar a nossa vida mais balanceada, para entender quais as bolas que são importantes para deixarmos levantadas. Valeu cada minuto.”</blockquote><figcaption>Cliente</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Oferta -->
+  <section class="faixa oferta-faixa" id="oferta">
+    <div class="miolo">
+      <p class="olho">Black Friday · até 30/11</p>
+      <h2>Eu quero a minha sessão</h2>
+      <div class="oferta">
+        <div class="preco">
+          <p class="de">De R$ 840</p>
+          <p class="valor">R$ 630 <small>· 25% OFF</small></p>
+          <p class="obs">Em 2x de R$ 315: metade no agendamento, metade no dia da sessão. Fora do Brasil: € 102 (2x de € 51).</p>
+          <a class="btn" href="https://wa.me/message/5CONS7NKESFID1" target="_blank" rel="noopener">Quero garantir pelo WhatsApp</a>
+          <p class="mentoria">Se, depois da sessão, você seguir para a Mentoria, a segunda parcela não é cobrada.</p>
+        </div>
+        <div class="passos">
+          <h3>Como garantir</h3>
+          <ol>
+            <li>Você me chama no WhatsApp (+351 913 720 165) com a mensagem “Black Friday Diagnóstico” e faz o pagamento da primeira parcela.</li>
+            <li>Eu te envio o link para agendar e o questionário, que precisa ser entregue até 5 dias antes do encontro.</li>
+            <li>No dia do encontro, você faz o pagamento da segunda parcela.</li>
+          </ol>
+          <p class="site"><a href="https://www.arquiteturadevida.com/diagnostico-de-estilo-de-vida/" target="_blank" rel="noopener">Saiba mais no site</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fecho -->
+  <section class="faixa papel fecho">
+    <div class="miolo">
+      <h2>Saúde é <em>ação</em>. Viver é <em>agora</em>.</h2>
+      <div class="cta"><a class="btn" href="https://wa.me/message/5CONS7NKESFID1" target="_blank" rel="noopener">Quero a minha sessão</a></div>
+      <p class="assina">Vamos juntas?<br>Marina Rondon · Arquiteta de Vida</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><span>@arquiteturadevida.marinarondon</span><span>@marinarondon</span><a href="https://www.arquiteturadevida.com" target="_blank" rel="noopener">arquiteturadevida.com</a></footer>
+
+</body>
+</html>
